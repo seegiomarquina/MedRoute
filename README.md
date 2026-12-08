@@ -1,4 +1,4 @@
-**MedRoute AI | Predictive Healthcare Operations & Resource Optimization**
+**MedRoute | Predictive Healthcare Operations & Resource Optimization**
 
 Built MedRoute AI, an end-to-end Data Science research project exploring how predictive analytics and algorithmic optimization can support hospital operational planning.
 
@@ -16,3 +16,5 @@ Key implementations:
 The project uses synthetic data and is intended for educational and operational research, not clinical decision-making.
 
 #DataScience #MachineLearning #Python #HealthcareAnalytics #XGBoost #DSA #PortfolioProject
+
+unleash the unlimit
